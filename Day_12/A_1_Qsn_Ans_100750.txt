@@ -1,0 +1,44 @@
+1. What is IDS ?
+
+The temp IDS stands for Intrusion Detection System. 
+IDS helps to send an alert when ever specific traffic tiggers the alert rules specified in the local.rules.
+This is used when a user only wants to detect if any action or a bad traffic is on its work.
+A tool named as Snort is used in these scenarios.
+
+2. Difference between IDS and IPS.
+
+The temp IDS stands for Intrusion Detection System where as IPS stands for Intrusion Protection System.
+The IDS only sends alerts on encountering a bad traffic where as IPS sends alerts but also tries to stop the bad traffic.
+
+3. What is Snort ?
+
+Snort is a tool which is used as an IDS as well as an IPS based on how it is configured.
+It is a one stop for IDS users as well as IPS users too.
+
+4. What is port scanning ?
+
+Port scanning means looking for the open ports on a target machine.
+This prot scanning is done with the help of target machine IP.
+The tool which is used for port scanning is NMAP.
+Ethically no port scannig should be done without the authorization.
+
+5. What is Nmap used for ?
+
+Nmap is used for port scanning of a machine.
+It requires an IP of the target machine to scan which ports are open and which are closed.
+
+6. What is HOME_NET ?
+
+The temp HOME_NET refers to the ip address of user's machine.
+It is written in the snort.conf file for configuration.
+
+7. What is a Snort rule ?
+
+A Snort rule is a condition which is specified in the local.rules file.
+This rule tells what is to be done when a specific traffic is encountered.
+
+8. What is SID in Snort ? 
+
+The SID in Snort is a id of that alert.
+This ID generally should be 7 digits or more.
+It should be unique for each and every rule specified in the rules folder.
